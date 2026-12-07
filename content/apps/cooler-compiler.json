@@ -1,0 +1,49 @@
+{
+  "slug": "cooler-compiler",
+  "name": "Cooler Compiler",
+  "category": "development",
+  "platform": "macOS",
+  "summary": "Compile, inspect and run programs written in the COOL teaching language.",
+  "intro": "Cooler Compiler brings the COOL teaching language to a desktop workspace. Write a program, inspect compiler diagnostics and intermediate results, and run examples in the integrated simulator.",
+  "features": [
+    {
+      "title": "Edit and compile",
+      "body": "Open a bundled example or write a COOL program, then compile it to inspect diagnostics and output."
+    },
+    {
+      "title": "Simulate MIPS",
+      "body": "Step through generated code using the simulator and inspect program output."
+    }
+  ],
+  "support": [
+    {
+      "title": "Getting started",
+      "paragraphs": [
+        "Open an example and use the compile control. Review the diagnostics panel for the source location of a problem."
+      ]
+    },
+    {
+      "title": "Exporting work",
+      "paragraphs": [
+        "Use the export controls to save supported output and reports. Include a minimal example and the app version when reporting a compiler issue."
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "title": "Source code and output",
+      "paragraphs": [
+        "Compilation and simulation run on your Mac. The desktop interface communicates with the compiler over a local loopback connection. Source code, generated output and session state are handled on the Mac."
+      ]
+    },
+    {
+      "title": "Files and sharing",
+      "paragraphs": [
+        "Files you open, save or share are handled according to the destination you choose. The compiler does not send your source code to a developer-operated service."
+      ]
+    }
+  ],
+  "repositories": [],
+  "privacy_date": "December 6, 2026",
+  "reviewed_date": "December 6, 2026"
+}

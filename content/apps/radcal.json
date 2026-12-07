@@ -1,0 +1,55 @@
+{
+  "slug": "radcal",
+  "name": "RadCal",
+  "category": "imaging",
+  "platform": "iOS and iPadOS",
+  "summary": "Track attendance, shifts and signatures during medical residency.",
+  "intro": "RadCal organizes monthly attendance records, default shifts and reports. Set up your own schedule or import a file provided by your service.",
+  "features": [
+    {
+      "title": "Attendance",
+      "body": "Record start and end times, a sector and signatures for a shift."
+    },
+    {
+      "title": "Reports",
+      "body": "Review hours and export monthly records."
+    }
+  ],
+  "support": [
+    {
+      "title": "Set up shifts",
+      "paragraphs": [
+        "Open Settings to choose your schedule. The built-in example uses fictional sectors and has no prefilled names."
+      ]
+    },
+    {
+      "title": "Protect exports",
+      "paragraphs": [
+        "Attendance exports and backups can contain personal information. Share them through a destination authorized by your institution."
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "title": "Attendance data",
+      "paragraphs": [
+        "RadCal stores the identity, shifts, sectors, notes and signatures you enter. The app uses this data to organize attendance and generate reports."
+      ]
+    },
+    {
+      "title": "iCloud and exports",
+      "paragraphs": [
+        "When iCloud sync is available and enabled, RadCal uses your private iCloud store to keep records in sync. Reports and backups go to destinations you choose."
+      ]
+    },
+    {
+      "title": "Notifications",
+      "paragraphs": [
+        "Optional reminders are scheduled on the device. Reminder text does not include names or sectors."
+      ]
+    }
+  ],
+  "repositories": [],
+  "privacy_date": "December 6, 2026",
+  "reviewed_date": "December 6, 2026"
+}

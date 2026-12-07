@@ -16,11 +16,12 @@ CATEGORIES = [
 ORDER = ['isis-dicom-viewer', 'isis-dicom-viewer-macos', 'dicom-slides', 'scout', 'radref', 'dicom-agent-tools',
          'totalsegmentator-plugin', 'dicom-swift', 'mtk', 'dicom-go', 'codeatlas',
          'the-legend-of-source', 'turing-lab', 'logisim-evolution-mobile', 'autocomp', 'podcast-intelligence',
-         'macpgp', 'video-subtitler']
+         'macpgp', 'video-subtitler', 'cooler-compiler', 'gitforge', 'radcal']
 MARKS = {'isis-dicom-viewer': 'Is', 'isis-dicom-viewer-macos': 'Is', 'dicom-slides': 'Ds', 'scout': 'Sc', 'radref': 'Rr',
          'dicom-agent-tools': 'Da', 'totalsegmentator-plugin': 'Ts', 'dicom-swift': 'Ds',
          'mtk': 'Mtk', 'dicom-go': 'Dg', 'codeatlas': 'Ca', 'the-legend-of-source': 'Ls',
-         'turing-lab': 'Tl', 'podcast-intelligence': 'Pi', 'macpgp': 'Pgp', 'video-subtitler': 'Vs'}
+         'turing-lab': 'Tl', 'podcast-intelligence': 'Pi', 'macpgp': 'Pgp', 'video-subtitler': 'Vs',
+         'cooler-compiler': 'Cc', 'gitforge': 'Gf', 'radcal': 'Rc'}
 
 
 def e(text):

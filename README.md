@@ -2,7 +2,7 @@
 
 Static HTML and CSS for https://thalesmms.github.io/. The published site has no JavaScript, forms, analytics, external fonts, or runtime dependencies.
 
-The directory includes 18 project sections. Every project has a presentation, support, and privacy page. The macOS Mac App Store edition of IsiX also has a data collection declaration. Root and custom 404 pages bring the total to 57 HTML pages.
+The directory includes 21 project sections. Every project has a presentation, support, and privacy page. The macOS Mac App Store edition of IsiX also has a data collection declaration. Root and custom 404 pages bring the total to 66 HTML pages.
 
 ## Preview and maintain
 
@@ -52,6 +52,9 @@ Each base below also has `support/` and `privacy/` subpages.
 | Scout | `/apps/scout/` |
 | MacPGP | `/apps/macpgp/` |
 | Video Subtitler | `/apps/video-subtitler/` |
+| Cooler Compiler | `/apps/cooler-compiler/` |
+| GitForge | `/apps/gitforge/` |
+| RadCal | `/apps/radcal/` |
 
 Support and privacy copy describes the inspected implementation, including platform differences and optional provider integrations. It does not assert store availability, clinical certification, or control over third-party retention. Re-audit the affected code before updating a policy for changed data handling.
 

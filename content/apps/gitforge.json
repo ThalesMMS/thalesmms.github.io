@@ -1,0 +1,55 @@
+{
+  "slug": "gitforge",
+  "name": "GitForge",
+  "category": "development",
+  "platform": "iPadOS",
+  "summary": "Work with Git repositories on iPad.",
+  "intro": "GitForge is a Git client for iPad. Clone or import a repository, browse its commit history, review changes, stage files or hunks and make commits.",
+  "features": [
+    {
+      "title": "Repository workspace",
+      "body": "Browse branches, history and files and review working tree changes."
+    },
+    {
+      "title": "Git operations",
+      "body": "Stage, commit and manage branches within your repository."
+    }
+  ],
+  "support": [
+    {
+      "title": "Open a repository",
+      "paragraphs": [
+        "Clone a public HTTPS repository or import a working copy. Use a repository you own when testing changes to a remote."
+      ]
+    },
+    {
+      "title": "Connect to a remote",
+      "paragraphs": [
+        "Private repositories require credentials appropriate for the host. Check the remote URL and authentication settings if a connection fails."
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "title": "On-device data",
+      "paragraphs": [
+        "Managed working copies, repository metadata and preferences are stored on the iPad. Credentials managed by GitForge are stored in Keychain."
+      ]
+    },
+    {
+      "title": "Remote services",
+      "paragraphs": [
+        "When you connect to a Git host, it receives your Git or API requests. Pushes send repository objects and commit metadata to the selected host. The optional SSH companion connects to the remote machine you choose."
+      ]
+    },
+    {
+      "title": "Files and deletion",
+      "paragraphs": [
+        "The optional Files integration exposes working files for managed repositories. Backups and exported files remain at their selected destinations, and deleting a local copy does not delete a remote repository."
+      ]
+    }
+  ],
+  "repositories": [],
+  "privacy_date": "December 6, 2026",
+  "reviewed_date": "December 6, 2026"
+}
