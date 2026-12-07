@@ -43,6 +43,12 @@
       ]
     },
     {
+      "title": "Optional AI services",
+      "paragraphs": [
+        "If you configure and use an AI or embeddings endpoint, GitForge sends requests to the endpoint you choose. Depending on the feature, those requests can include prompts, repository context or file content. The endpoint operator handles that information according to its own policy. Credentials entered in the app are stored in Keychain."
+      ]
+    },
+    {
       "title": "Files and deletion",
       "paragraphs": [
         "The optional Files integration exposes working files for managed repositories. Backups and exported files remain at their selected destinations, and deleting a local copy does not delete a remote repository."
