@@ -259,7 +259,7 @@ def home(projects):
 <section id="about" class="about-section">
 <p class="eyebrow">About the developer</p>
 <h2>Clinical experience meets software engineering.</h2>
-<p>I'm Thales Matheus M Santos, a physician, radiologist, and computer science undergraduate. My projects explore medical imaging, AI-assisted tools, and software development, alongside apps for learning and everyday work.</p>
+<p>I'm a diagnostic radiologist and computer scientist with a special interest in medical imaging, AI, and software engineering. I build tools for healthcare, education, and everyday life.</p>
 </section>
 <section id="contact" class="contact-section">
 <h2>Get in touch</h2>
